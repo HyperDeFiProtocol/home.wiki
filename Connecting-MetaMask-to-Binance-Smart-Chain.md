@@ -17,3 +17,8 @@
 - **Currency Symbol:**<br>`BNB`
 - **Block Explorer URL:**<br>`https://testnet.bscscan.com`
 
+
+## To get free BNB on BSC Chain Testnet
+
+- Visit [Binance Smart Chain Faucet](https://testnet.binance.org/faucet-smart)
+
