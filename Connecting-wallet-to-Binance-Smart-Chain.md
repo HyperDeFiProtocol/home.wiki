@@ -1,6 +1,8 @@
+## MetaMask
+
 `Metamask` - `Settings` - `Networks` - `Add Network`
 
-## BSC Chain Mainnet
+### BSC Chain Mainnet
 
 - **Network Name:**<br>`BSC Mainnet`
 - **New RPC URL:**<br>`https://bsc-dataseed.binance.org/`
@@ -9,7 +11,7 @@
 - **Block Explorer URL:**<br>`https://bscscan.com`
 
 
-## BSC Chain Testnet
+### BSC Chain Testnet
 
 - **Network Name:**<br>`BSC Testnet`
 - **New RPC URL:**<br>`https://data-seed-prebsc-1-s1.binance.org:8545/`
